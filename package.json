@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://AshV.github.io/comicgenstudio/",
+  "homepage": "https://AshV.github.io/comic-gen-studio/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
